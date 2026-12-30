@@ -1,6 +1,6 @@
 # Graduate Admission: Classifier Fusion
 
-Code and results for the paper "Does Classifier Fusion Improve Graduate Admission Advice? A Repeated, Student-Centred Evaluation of Stacking and the Choquet Integral".
+Code and results for the paper "Classifier Fusion for Graduate Admission Advice: A Repeated, Student-Centered Evaluation of Stacking and the Choquet Integral".
 
 ## Files
 
